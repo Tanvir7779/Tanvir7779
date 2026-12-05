@@ -6,7 +6,7 @@
 <!-- Animated Typing Subtitle -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=BSc+in+CSE+%40+Daffodil+International+University+(CGPA+4.00);Building+Android+Apps+%26+Full-Stack+Web+Applications;Exploring+AI%2FML%2C+Cloud+(AWS)+%26+Computer+Networking;Open+to+Software+Engineering+Internships+(Remote%2FHybrid%2FOn-site)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=4th-Year+BSc+in+CSE+%40+Daffodil+International+University;Building+Android+Apps+%26+Full-Stack+Web+Applications;Exploring+AI%2FML%2C+Cloud+(AWS)+%26+Computer+Networking;Passionate+About+Clean+Code+%26+Real-World+Software" alt="Typing SVG" />
   </a>
 </div>
 
@@ -31,12 +31,11 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Md. Tanvir Shah**, a 3rd-year **Computer Science & Engineering** student at **Daffodil International University (DIU)** maintaining a **4.00 CGPA**. I enjoy turning real-world problems into clean, practical, database-driven software across **Android**, **Full-Stack Web**, and **Desktop** platforms.
+Hi! I'm **Md. Tanvir Shah**, a 4th-year **Computer Science & Engineering** student at **Daffodil International University (DIU)**. I enjoy turning real-world problems into clean, practical, database-driven software across **Android**, **Full-Stack Web**, and **Desktop** platforms.
 
-- 🎓 **Education:** BSc in Computer Science & Engineering, Daffodil International University *(Expected 2027 · CGPA: 4.00)*
+- 🎓 **Education:** BSc in Computer Science & Engineering, Daffodil International University *(4th Year · Expected 2027)*
 - 💻 **Core Focus:** Android App Development, Full-Stack Web Development & Database Systems
 - 🌱 **Currently Exploring:** Machine Learning / AI Foundations, AWS Cloud & Computer Networking (Cisco)
-- 💼 **Status:** Open to **Remote, Hybrid, or On-site Software Engineering Internships**
 - 📫 **Reach Me:** [tanvirshah551@gmail.com](mailto:tanvirshah551@gmail.com) · [tanvir241-15-892@diu.edu.bd](mailto:tanvir241-15-892@diu.edu.bd)
 
 ---
@@ -87,12 +86,11 @@ Hi! I'm **Md. Tanvir Shah**, a 3rd-year **Computer Science & Engineering** stude
 
 ---
 
-## 🏆 Certifications & Achievements
+## 🏆 Certifications
 
 - ☁️ **AWS Academy Graduate – Cloud Foundations**
 - 🏅 **DIU PPS Certificate** — Daffodil International University
 - 🏅 **DIU UTA Certificate** — Daffodil International University
-- 🎓 **Academic Excellence** — Current CGPA **4.00 / 4.00** (BSc in CSE, DIU) & HSC GPA **5.00 / 5.00**
 
 ---
 
